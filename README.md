@@ -4,7 +4,7 @@ The LoopHands Virtual Computer provides the optional Windows workspace runtime f
 
 ## Download
 
-Download guest.tar.gz, manifest.json, and SHA256SUMS from the latest preview release at https://github.com/entanveer/loophands-virtual-computer/releases. Verify the archive SHA-256 before using it. LoopHands also checks the selected runtime archive against the manifest embedded in the application package.
+Download guest.tar.gz, manifest.json, and SHA256SUMS from the latest preview release at https://github.com/zeeshantanveer/loophands-virtual-computer/releases. Verify the archive SHA-256 before using it. LoopHands also checks the selected runtime archive against the manifest embedded in the application package.
 
 - Archive size: 1,706,581,731 bytes
 - Archive SHA-256: 9d45e66f002a89d9cbf126b111816ab13f1bded06bcade8e4a72021fd48cda5f
@@ -28,4 +28,5 @@ The repository metadata and LoopHands packaging materials are licensed under Apa
 ## Source
 
 LoopHands application source is maintained separately at https://github.com/zeeshantanveer/loophands-v1. This repository publishes the Windows runtime archive and its integrity manifest.
+
 
