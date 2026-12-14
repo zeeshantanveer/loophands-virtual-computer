@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "platform": "win32-x64",
+  "images": [
+    {
+      "name": "browser",
+      "reference": "loophands-review-browser:patched",
+      "id": "sha256:8805bbd11a80758116ad5d94c7c8c5f237ad3a55b7dd13f58983854c3ae415fb",
+      "file": "images/browser.tar.zst",
+      "sha256": "6f83673730f9e9ae42c3bd86be3f1320cd3a74819b65dfd99233020e306e9d1e",
+      "size": 1700844495
+    },
+    {
+      "name": "workspace",
+      "reference": "loophands-review-workspace:verified",
+      "id": "sha256:7f8047f46e45dd518d761baa6bc24125ad543062c7930c816da6990a6cde6686",
+      "file": "images/workspace.tar.zst",
+      "sha256": "77bb0761621aa0ca9f08770beeab508082f96f31fa5d9f63ed19e211de71afae",
+      "size": 2199313352
+    },
+    {
+      "name": "postgres",
+      "reference": "loophands-review-postgres:secured",
+      "id": "sha256:9e991f2a15298edefec064358eb93b474afbe9ba2846bb54f5ba0878186dc030",
+      "file": "images/postgres.tar.zst",
+      "sha256": "1855b2206c07489a1fd4607bb8e60512cda811ef1250da827f46865ec238b890",
+      "size": 313345333
+    }
+  ],
+  "guest": {
+    "file": "guest.tar.gz",
+    "bytes": 1706581731,
+    "expandedBytes": 1920837120,
+    "sha256": "9d45e66f002a89d9cbf126b111816ab13f1bded06bcade8e4a72021fd48cda5f"
+  }
+}
